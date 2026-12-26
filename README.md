@@ -15,8 +15,7 @@ Independent builder exploring systems, tools, and software — driven by curiosi
 
 #### Approach
 
-I build things I actually use. Whether it's low-level tuning, everyday apps, or small utilities, I prefer clean architecture, real measurements over hype, and software that leaves no mess behind.
-
+I build things I actually use. Whether it's low-level tuning, everyday apps, or small utilities. 
 ---
 
 Telegram · [@bagasadityaa](https://t.me/bagasadityaa)
